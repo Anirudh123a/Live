@@ -1,0 +1,193 @@
+.comingPage {
+  min-height: 100vh;
+  width: 100%;
+  display: flex;
+  justify-content: center;   /* center horizontally */
+  align-items: center;       /* center vertically */
+  background: radial-gradient(circle at top, #1e1b4b, #050816);
+  padding: 20px;
+}
+
+.comingCard {
+  width: 100%;
+  max-width: 950px;
+  padding: 60px 50px;
+  border-radius: 30px;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(15px);
+  box-shadow: 0px 20px 80px rgba(0, 0, 0, 0.4);
+  text-align: center;
+}
+
+.timerGrid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  margin-top: 40px;
+  justify-content: center;
+}
+
+.timeBox {
+  padding: 25px;
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.timeBox h2 {
+  font-size: 45px;
+  font-weight: 900;
+  color: white;
+  margin: 0;
+}
+
+.timeBox p {
+  margin-top: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.timeBox.highlight {
+  border: 1px solid rgba(236, 72, 153, 0.6);
+}
+
+.comingTitle {
+  font-size: 55px;
+  font-weight: 900;
+  color: white;
+  margin-bottom: 15px;
+}
+
+.comingSubtitle {
+  font-size: 16px;
+  color: rgba(255, 255, 255, 0.75);
+}
+
+.unlockNote {
+  margin-top: 35px;
+  font-size: 14px;
+  font-weight: 600;
+  color: rgba(255, 255, 255, 0.75);
+}
+
+@media (max-width: 850px) {
+  .timerGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .comingTitle {
+    font-size: 38px;
+  }
+}
+
+@media (max-width: 500px) {
+  .timerGrid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.comingContainer {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: radial-gradient(circle at top, #1e1b4b, #0b0f1a);
+  padding: 30px;
+}
+
+.comingCard {
+  width: 100%;
+  max-width: 750px;
+  padding: 50px;
+  border-radius: 26px;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  backdrop-filter: blur(16px);
+  text-align: center;
+  box-shadow: 0px 20px 60px rgba(0, 0, 0, 0.35);
+  animation: fadeUp 0.8s ease;
+}
+
+.comingTitle {
+  font-size: 42px;
+  font-weight: 900;
+  color: white;
+  margin-bottom: 10px;
+}
+
+.comingSubtitle {
+  font-size: 16px;
+  color: rgba(255, 255, 255, 0.75);
+  margin-bottom: 40px;
+  line-height: 1.6;
+}
+
+.timerBox {
+  display: flex;
+  justify-content: center;
+  gap: 18px;
+  flex-wrap: wrap;
+}
+
+.timeCard {
+  width: 120px;
+  padding: 18px;
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.07);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  transition: 0.3s;
+}
+
+.timeCard:hover {
+  transform: translateY(-5px);
+  border-color: rgba(236, 72, 153, 0.55);
+  box-shadow: 0px 18px 50px rgba(236, 72, 153, 0.12);
+}
+
+.timeCard h2 {
+  font-size: 38px;
+  font-weight: 900;
+  margin: 0;
+  color: white;
+}
+
+.timeCard p {
+  margin-top: 8px;
+  font-size: 14px;
+  font-weight: 700;
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.comingFooter {
+  margin-top: 35px;
+  font-size: 14px;
+  font-weight: 700;
+  color: rgba(255, 255, 255, 0.75);
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(25px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0px);
+  }
+}
+
+@media (max-width: 600px) {
+  .comingTitle {
+    font-size: 32px;
+  }
+
+  .comingCard {
+    padding: 35px;
+  }
+
+  .timeCard {
+    width: 100px;
+  }
+}
