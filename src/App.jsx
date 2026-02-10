@@ -9,7 +9,7 @@ export default function App() {
   const [registrationOpen, setRegistrationOpen] = useState(false);
 
   // ✅ SET YOUR REGISTRATION OPEN DATE & TIME HERE
-  const targetDate = "2026-02-10T10:00:00";
+  const targetDate = "2026-02-10T09:00:00";
   // YYYY-MM-DDTHH:MM:SS
 
   // ✅ Coming Soon Page Before Unlock
